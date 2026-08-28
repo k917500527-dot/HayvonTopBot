@@ -1,10 +1,3 @@
-# from aiogram import types, filters, Router
-# r=Router()
-#
-#     animal = msg.text.lower()
-#
-#     if animal == "sher":
-#         await msg.answer_photo("https://www.peakpx.com/en/hd-wallpaper-desktop-wncos")
 from aiogram import Router, types, filters, F
 from aiogram.types import Message
 
